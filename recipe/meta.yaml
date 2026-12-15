@@ -3,7 +3,7 @@
 
 package:
   name: r-mlr3tuningspaces
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: cd681d6432bacfdabbee93eda1218d6ee7d82d095a6fc903cfd565c080f2406c
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
